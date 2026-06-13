@@ -1,5 +1,5 @@
 #  Advocacia Pro-Gestão
-
+## Link do projeto para testes no navegador: advoga-gestao.vercel.app
 Este repositório contém o código-fonte da principal atividade prática da disciplina, focado no desenvolvimento assistido por Inteligência Artificial Generativa. O aplicativo é um painel de controle interno para escritórios de advocacia gerenciarem processos segmentados por comarcas e organizarem audiências virtuais integradas ao Microsoft Teams.
 
 ---
