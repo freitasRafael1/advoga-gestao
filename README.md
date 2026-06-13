@@ -1,16 +1,33 @@
-# React + Vite
+#  Advocacia Pro-Gestão
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este repositório contém o código-fonte da principal atividade prática da disciplina, focado no desenvolvimento assistido por Inteligência Artificial Generativa. O aplicativo é um painel de controle interno para escritórios de advocacia gerenciarem processos segmentados por comarcas e organizarem audiências virtuais integradas ao Microsoft Teams.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Relatório de Desenvolvimento (IA Generativa)
 
-## React Compiler
+Como parte dos requisitos da atividade, abaixo estão documentadas as métricas de tempo, divisão de código e diário de sentimentos durante a concepção do software.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Divisão do Tempo por Fase
+O projeto levou um tempo total estimado de **2 horas e 30 minutos**, distribuídos da seguinte forma:
+* **Planejamento e Escopo (20 min):** Alinhamento com a IA para estruturar as tabelas relacionais de processos e comarcas e desenhar a lógica de funcionamento da agenda.
+* **Codificação de Estrutura e Estados (40 min):** Implementação dos estados do React (`useState`), gerenciamento de navegação entre abas e funções de persistência no `localStorage`.
+* **Design e UI com Tailwind CSS (40 min):** Construção da interface responsiva e paleta de cores sóbria corporativa (azul-escuro e detalhes em âmbar).
+* **Resolução de Problemas / Debug (30 min):** Diagnóstico e resolução de um conflito crítico de ambiente entre o Tailwind v4, PostCSS e Vite, além de tratativas de políticas de execução do PowerShell no ambiente Windows.
 
-## Expanding the ESLint configuration
+### 2. Métrica: Linhas de Código (Humano vs. IA)
+* **Código gerado por IA (90%):** A IA estruturou com maestria todo o componente React, tratou as regras de mapeamento do Tailwind, montou a estrutura de persistência local e criou a lógica de geração de convites de audiência formatados para a área de transferência.
+* **Código escrito manualmente (10%):** Atuação focada em revisão lógica, testes de mesa simulando as comarcas reais (Três Corações e Varginha), configuração manual dos arquivos de infraestrutura (`tailwind.config.js` e `postcss.config.js`) e comandos de terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 3. Diário de Sentimentos no uso da IA
+* **Animação:** Extrema agilidade em ver telas corporativas completas, limpas e visualmente profissionais surgindo a partir de um prompt bem desenhado. O ganho de produtividade é evidente.
+* **Frustração:** Pequenos momentos de atrito quando ocorrem erros nativos do ecossistema do Windows ou de versionamento de pacotes recém-lançados (como o Tailwind v4), onde a IA tende a repetir soluções automatizadas que falham em cenários locais de ambiente, exigindo intervenção e correção humana manual.
+* **Segurança:** Percepção consolidada de que a IA generativa atua como um copiloto e assistente de diagnóstico fantástico, permitindo que o desenvolvedor foque na regra de negócio enquanto ela acelera a sintaxe.
+
+---
+
+##  Tecnologias Utilizadas
+* **React** + **Vite**
+* **Tailwind CSS v4** (Estilização corporativa)
+* **Lucide React** (Pacote de Ícones de engenharia legal)
+* **Web Storage API** (`localStorage` para persistência local NoSQL)
